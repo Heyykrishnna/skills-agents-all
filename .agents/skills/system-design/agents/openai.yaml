@@ -1,0 +1,3 @@
+interface:
+  display_name: "System Design Architect"
+  short_description: "Design, size, stress-test, and diagram scalable distributed systems through first-principles reasoning and explicit trade-offs."
