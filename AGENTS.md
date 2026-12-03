@@ -99,6 +99,12 @@ These are routing pointers. The linked skill and its frontmatter define the actu
 | [teach](.agents/skills/teach/SKILL.md) | The user requests ongoing teaching in a persistent workspace. Ground lessons in their mission, trusted resources, and recorded progress. |
 | [scaffold-exercises](.agents/skills/scaffold-exercises/SKILL.md) | The user requests course exercise structures with problem, solution, or explainer variants. Use the course conventions and its validator when installed. |
 
+**UI and components**
+
+| Skill | Use when |
+| --- | --- |
+| [liquid-glass](.agents/skills/liquid-glass/SKILL.md) | The user asks for Liquid Glass UI, refractive/Apple-style glass controls, or a full screen built from glass components in React. Install verbatim via shadcn and follow its component and layout references. |
+
 Code quality
 ------------
 
