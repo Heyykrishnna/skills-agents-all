@@ -68,6 +68,7 @@ These are routing pointers. The linked skill and its frontmatter define the actu
 | [prototype](.agents/skills/prototype/SKILL.md) | A concrete UI or logic experiment is needed to answer a design question. Select the relevant branch, keep it runnable and explicitly temporary, and capture the conclusion. |
 | [research](.agents/skills/research/SKILL.md) | The user needs documentation, API facts, or another question investigated. Delegate reading to a background agent and capture findings with primary-source citations. |
 | [retro](.agents/skills/retro/SKILL.md) | The user requests a retrospective. Use session evidence to recommend improvements to tooling, checks, navigation, and agent instructions. |
+| [system-design](.agents/skills/system-design/SKILL.md) | Designing, sizing, stress-testing, evolving, or diagramming a backend or distributed system. Runs the 6-step reasoning loop across the 20 L0–L7 building-block references, BOTEC calculator, provider mappings, and self-contained HTML+SVG diagram engine. |
 
 **Setup and human procedures**
 
@@ -103,6 +104,7 @@ These are routing pointers. The linked skill and its frontmatter define the actu
 
 | Skill | Use when |
 | --- | --- |
+| [frontend-design](.agents/skills/frontend-design/SKILL.md) | Building, prototyping, animating, reviewing, auditing, or stress-testing web, Expo/React Native, or Swift UIs (hover/press states, motion tokens, choreography, gestures, CLS fixes, worst-case UI breaks, mobile-web polish, Sonner toasts, and AI UI generation). |
 | [liquid-glass](.agents/skills/liquid-glass/SKILL.md) | The user asks for Liquid Glass UI, refractive/Apple-style glass controls, or a full screen built from glass components in React. Install verbatim via shadcn and follow its component and layout references. |
 
 Code quality
