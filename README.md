@@ -128,8 +128,7 @@ skills-agents-all/
 ├── .bob/skills/              # Bob skill symlinks
 ├── .devin/skills/            # Devin skill symlinks
 ├── .grok/skills/             # Grok skill symlinks
-├── .hermes/skills/           # Hermes skill symlinks
-└── src/                      # Next.js web workspace
+└── .hermes/skills/           # Hermes skill symlinks
 ```
 
 ## Verification & Development
@@ -137,8 +136,4 @@ skills-agents-all/
 ```bash
 # Verify deterministic BOTEC sizing calculator against its golden fixture
 python3 .agents/skills/system-design/scripts/test_botec.py
-
-# Lint and build the Next.js workspace
-npm run lint
-npm run build
 ```
